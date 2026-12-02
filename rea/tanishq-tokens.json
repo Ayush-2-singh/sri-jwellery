@@ -1,0 +1,1185 @@
+{
+  "cssVariablesCount": 96,
+  "cssVariables": {
+    "color": {
+      "--color-white": "#fff",
+      "--color-black": "#000",
+      "--color-blue": "#0070d2",
+      "--color-green": "#1fa042",
+      "--color-primary": "#00a1e0",
+      "--color-red": "#c00",
+      "--color-success": "var(--color-green)",
+      "--color-danger": "var(--color-red)",
+      "--color-light-blue": "#7ed0ee",
+      "--color-grey1": "#f9f9f9",
+      "--color-grey2": "#eee",
+      "--color-grey3": "#ccc",
+      "--color-grey4": "#999",
+      "--color-grey5": "#666",
+      "--color-grey6": "#444",
+      "--color-grey7": "#222",
+      "--color-grey8": "#333",
+      "--color-grey-transparent-1": "rgba(0, 0, 0, 65%)",
+      "--color-grey-transparent-2": "rgba(0, 0, 0, 25%)",
+      "--color-light-gray": "var(--color-grey1)",
+      "--color-slightly-darker-gray": "var(--color-grey4)",
+      "--color-dark-gray": "var(--color-grey6)",
+      "--color-darker-gray": "var(--color-grey7)",
+      "--color-horizontal-rule-grey": "var(--color-grey3)",
+      "--color-product-number-grey": "var(--color-grey3)",
+      "--color-horizontal-border-grey": "var(--color-grey4)",
+      "--color-menu-link": "var(--color-grey6)",
+      "--color-close-menu-bg": "var(--color-grey2)",
+      "--color-link-color": "var(--color-dark-gray)",
+      "--color-hr-border-color": "var(--color-grey3)"
+    },
+    "skin": {
+      "--skin-background-color-1": "var(--color-gray1)",
+      "--skin-border-color-1": "var(--color-white)",
+      "--skin-main-text-color-1": "var(--color-gray7)",
+      "--skin-main-text-color-2": "var(--color-gray7)",
+      "--skin-menu-color-1": "#444",
+      "--skin-menu-color-1-invert": "var(--color-white)",
+      "--skin-menu-color-2": "#222",
+      "--skin-link-color-1": "#444",
+      "--skin-link-color-2": "var(--color-blue)",
+      "--skin-primary-color-1": "var(--color-primary)",
+      "--skin-primary-color-2": "var(--color-primary)",
+      "--skin-primary-color-invert-1": "var(--color-white)",
+      "--skin-selectbox-background-color-1": "var(--color-white)",
+      "--skin-selectbox-text-color-1": "var(--skin-main-text-color-1)",
+      "--skin-banner-background-color-1": "#444",
+      "--skin-banner-background-color-2": "#222",
+      "--skin-banner-text-color-1": "var(--color-white)",
+      "--skin-heading-color-1": "var(--color-primary)",
+      "--skin-heading-color-1-invert": "var(--color-white)",
+      "--skin-price-1": "var(--color-gray7)",
+      "--skin-header-font": "\"Dosis\"",
+      "--skin-body-font": "var(--font-family-sans-serif)"
+    },
+    "blue": {
+      "--blue": "#0070d2"
+    },
+    "indigo": {
+      "--indigo": "#6610f2"
+    },
+    "purple": {
+      "--purple": "#6f42c1"
+    },
+    "pink": {
+      "--pink": "#e83e8c"
+    },
+    "red": {
+      "--red": "#c00"
+    },
+    "orange": {
+      "--orange": "#ea6d00"
+    },
+    "yellow": {
+      "--yellow": "#ffc107"
+    },
+    "green": {
+      "--green": "#1fa042"
+    },
+    "teal": {
+      "--teal": "#20c997"
+    },
+    "cyan": {
+      "--cyan": "#17a2b8"
+    },
+    "white": {
+      "--white": "#fff"
+    },
+    "gray": {
+      "--gray": "#6c757d",
+      "--gray-dark": "#343a40"
+    },
+    "primary": {
+      "--primary": "#00a1e0"
+    },
+    "secondary": {
+      "--secondary": "#6c757d"
+    },
+    "success": {
+      "--success": "#27ba4f"
+    },
+    "info": {
+      "--info": "#17a2b8"
+    },
+    "warning": {
+      "--warning": "#ffc107"
+    },
+    "danger": {
+      "--danger": "#c00"
+    },
+    "light": {
+      "--light": "#f8f9fa"
+    },
+    "dark": {
+      "--dark": "#343a40"
+    },
+    "breakpoint": {
+      "--breakpoint-xs": "0",
+      "--breakpoint-xs-custom": "400px",
+      "--breakpoint-sm": "576px",
+      "--breakpoint-md": "768px",
+      "--breakpoint-lg": "1024px",
+      "--breakpoint-lg-custom": "1050px",
+      "--breakpoint-xl-custom": "1200px",
+      "--breakpoint-xl": "1280px",
+      "--breakpoint-xxl": "1300px",
+      "--breakpoint-xxxl": "1400px",
+      "--breakpoint-xxxl-custom": "1500px",
+      "--breakpoint-xxxxl": "1700px"
+    },
+    "font": {
+      "--font-family-sans-serif": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "--font-family-monospace": "SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace"
+    },
+    "ot": {
+      "--ot-footer-space": "10rem"
+    },
+    "nudge": {
+      "--nudge-bg": "#1A0D0E",
+      "--nudge-surface": "rgba(43, 16, 18, 0.88)",
+      "--nudge-border": "rgba(226, 194, 117, 0.25)",
+      "--nudge-gold": "#E2C275",
+      "--nudge-gold-light": "#F7E7B4",
+      "--nudge-gold-dark": "#A88434",
+      "--nudge-text": "#FFFFFF",
+      "--nudge-subtext": "#D1B8BA"
+    }
+  },
+  "fonts": [
+    [
+      "nunito_sansregular",
+      596
+    ],
+    [
+      "\"IBM Plex Sans\", sans-serif",
+      420
+    ],
+    [
+      "Fraunces, serif",
+      212
+    ],
+    [
+      "\"Albert Sans\", sans-serif",
+      16
+    ],
+    [
+      "Fraunces",
+      15
+    ],
+    [
+      "\"Cormorant Garamond\", Georgia, serif",
+      1
+    ]
+  ],
+  "fontSizes": [
+    [
+      "16px",
+      424
+    ],
+    [
+      "12px",
+      391
+    ],
+    [
+      "14px",
+      291
+    ],
+    [
+      "13.008px",
+      33
+    ],
+    [
+      "20px",
+      24
+    ],
+    [
+      "24px",
+      19
+    ],
+    [
+      "18px",
+      14
+    ],
+    [
+      "22px",
+      14
+    ],
+    [
+      "40px",
+      10
+    ],
+    [
+      "14.08px",
+      9
+    ],
+    [
+      "30px",
+      4
+    ],
+    [
+      "13px",
+      4
+    ],
+    [
+      "15px",
+      3
+    ],
+    [
+      "10px",
+      3
+    ],
+    [
+      "28px",
+      3
+    ],
+    [
+      "11px",
+      2
+    ],
+    [
+      "9px",
+      2
+    ],
+    [
+      "72px",
+      2
+    ],
+    [
+      "17px",
+      2
+    ],
+    [
+      "13.5px",
+      2
+    ]
+  ],
+  "fontWeights": [
+    [
+      "400",
+      1141
+    ],
+    [
+      "300",
+      53
+    ],
+    [
+      "700",
+      28
+    ],
+    [
+      "600",
+      25
+    ],
+    [
+      "500",
+      13
+    ]
+  ],
+  "textColors": [
+    [
+      "rgb(0, 0, 0)",
+      712
+    ],
+    [
+      "rgb(34, 34, 34)",
+      307
+    ],
+    [
+      "rgb(255, 255, 255)",
+      64
+    ],
+    [
+      "rgb(131, 39, 41)",
+      25
+    ],
+    [
+      "rgb(205, 205, 205)",
+      24
+    ],
+    [
+      "rgb(86, 84, 78)",
+      22
+    ],
+    [
+      "rgb(48, 7, 8)",
+      17
+    ],
+    [
+      "rgb(122, 23, 48)",
+      15
+    ],
+    [
+      "rgb(52, 25, 35)",
+      14
+    ],
+    [
+      "rgb(65, 63, 58)",
+      13
+    ],
+    [
+      "rgb(76, 13, 29)",
+      9
+    ],
+    [
+      "rgb(149, 70, 72)",
+      7
+    ],
+    [
+      "rgb(85, 85, 85)",
+      6
+    ],
+    [
+      "rgb(7, 2, 2)",
+      4
+    ],
+    [
+      "rgb(99, 21, 23)",
+      3
+    ]
+  ],
+  "backgrounds": [
+    [
+      "rgb(255, 255, 255)",
+      20
+    ],
+    [
+      "rgb(131, 39, 41)",
+      12
+    ],
+    [
+      "rgb(255, 252, 247)",
+      6
+    ],
+    [
+      "rgb(99, 21, 23)",
+      2
+    ],
+    [
+      "rgb(228, 133, 134)",
+      2
+    ],
+    [
+      "rgb(255, 250, 247)",
+      1
+    ],
+    [
+      "rgb(245, 245, 245)",
+      1
+    ],
+    [
+      "rgb(251, 233, 234)",
+      1
+    ],
+    [
+      "rgba(255, 255, 255, 0.3)",
+      1
+    ],
+    [
+      "rgb(242, 231, 233)",
+      1
+    ],
+    [
+      "rgb(48, 7, 8)",
+      1
+    ],
+    [
+      "rgb(56, 96, 190)",
+      1
+    ],
+    [
+      "rgba(31, 10, 16, 0.75)",
+      1
+    ],
+    [
+      "rgba(255, 250, 240, 0.85)",
+      1
+    ],
+    [
+      "rgb(241, 241, 241)",
+      1
+    ]
+  ],
+  "radii": [
+    [
+      "8px",
+      374
+    ],
+    [
+      "30px",
+      18
+    ],
+    [
+      "12px",
+      13
+    ],
+    [
+      "999px",
+      10
+    ],
+    [
+      "2px",
+      9
+    ],
+    [
+      "50%",
+      6
+    ],
+    [
+      "10px",
+      4
+    ],
+    [
+      "20px",
+      3
+    ],
+    [
+      "18px",
+      3
+    ],
+    [
+      "70px",
+      2
+    ]
+  ],
+  "body": {
+    "fontFamily": "\"IBM Plex Sans\", sans-serif",
+    "fontSize": "16px",
+    "color": "rgb(34, 34, 34)",
+    "background": "rgb(255, 255, 255)",
+    "lineHeight": "24px"
+  },
+  "layout": {
+    "viewport": "1440x715",
+    "docHeight": 8008,
+    "maxContentWidths": [
+      "1320px",
+      "100%",
+      "465px",
+      "25%",
+      "41.6667%",
+      "58.3333%",
+      "50%",
+      "1440px",
+      "33.3333%",
+      "66.6667%",
+      "480px",
+      "394px",
+      "90%",
+      "325px",
+      "200px",
+      "55px",
+      "100px",
+      "180px"
+    ],
+    "containerPaddings": [
+      "12px",
+      "15px",
+      "4px",
+      "11px",
+      "6px",
+      "20px",
+      "10px",
+      "14px",
+      "30px",
+      "3px",
+      "16px",
+      "18px",
+      "24px",
+      "8px",
+      "26px",
+      "5px",
+      "25px",
+      "7px",
+      "52px",
+      "56px"
+    ]
+  },
+  "sections": [
+    {
+      "i": 0,
+      "tag": "section",
+      "cls": "t-search-header",
+      "top": 22,
+      "height": 43,
+      "heading": null,
+      "text": "Search for diamond jewellery gold necklace engagement rings diamond jewellery gold necklace engagement rings diamond jewellery"
+    },
+    {
+      "i": 1,
+      "tag": "section",
+      "cls": "t-search-header",
+      "top": 0,
+      "height": 0,
+      "heading": null,
+      "text": "Search for gold necklace engagement rings diamond jewellery Click here to search your favorite jewellery using camera or image."
+    },
+    {
+      "i": 2,
+      "tag": "section",
+      "cls": "t-search-header",
+      "top": 0,
+      "height": 0,
+      "heading": null,
+      "text": "Search for gold necklace engagement rings diamond jewellery Click here to search your favorite jewellery using camera or image."
+    },
+    {
+      "i": 3,
+      "tag": "section",
+      "cls": "t-search-header",
+      "top": 0,
+      "height": 0,
+      "heading": null,
+      "text": "Search for gold necklace engagement rings diamond jewellery Click here to search your favorite jewellery using camera or image."
+    },
+    {
+      "i": 4,
+      "tag": "section",
+      "cls": "ot-sdk-row ot-cat-grp",
+      "top": 0,
+      "height": 0,
+      "heading": "Manage Consent Preferences",
+      "text": "Manage Consent PreferencesStrictly Necessary CookiesAlways ActiveThese cookies are necessary for the website to function and cannot be switched off in our syste"
+    },
+    {
+      "i": 5,
+      "tag": "section",
+      "cls": "ot-hide ot-pc-scrollbar",
+      "top": 0,
+      "height": 0,
+      "heading": "Cookie Details",
+      "text": "Back ButtonCookie Details Search IconFilter IconClear checkbox label labelApply CancelConsent Leg.Interest checkbox label label checkbox label label checkbox la"
+    },
+    {
+      "i": 6,
+      "tag": "section",
+      "cls": "",
+      "top": 0,
+      "height": 0,
+      "heading": null,
+      "text": "Clear checkbox label labelApply Cancel"
+    },
+    {
+      "i": 7,
+      "tag": "section",
+      "cls": "ot-pc-scrollbar",
+      "top": 0,
+      "height": 0,
+      "heading": null,
+      "text": "Consent Leg.Interest checkbox label label checkbox label label checkbox label label"
+    },
+    {
+      "i": 8,
+      "tag": "button",
+      "cls": "tq-icon-btn",
+      "top": 152,
+      "height": 32,
+      "heading": null,
+      "text": "×"
+    },
+    {
+      "i": 9,
+      "tag": "button",
+      "cls": "tq-back-btn",
+      "top": 0,
+      "height": 0,
+      "heading": null,
+      "text": "‹ Back"
+    },
+    {
+      "i": 10,
+      "tag": "section",
+      "cls": "tq-screen active",
+      "top": 138,
+      "height": 440,
+      "heading": "Best Picks for Your Budget",
+      "text": "Best Picks for Your Budget Choose your budget and be among the first to hear about our festive offer Less than ₹25k Less than ₹30k Less than ₹50k Less than ₹1 L"
+    },
+    {
+      "i": 11,
+      "tag": "section",
+      "cls": "tq-screen",
+      "top": 0,
+      "height": 0,
+      "heading": "Almost there…",
+      "text": "Almost there… Unlock your products and you’ll be among the first to know about our festive offer. Name Please enter a valid Name (letters only) Mobile number Pl"
+    },
+    {
+      "i": 12,
+      "tag": "section",
+      "cls": "tq-screen tq-carousel-screen",
+      "top": 0,
+      "height": 0,
+      "heading": "Best Products in Your Budget",
+      "text": "Best Products in Your Budget When our festive offer goes live, you’ll be among the first to hear. All Jewellery ▾ ‹ ›"
+    }
+  ],
+  "headings": [
+    {
+      "tag": "H3",
+      "text": "Search With A Pic And Find The Same Or Similar Jewelleries",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "Fraunces",
+      "letterSpacing": "normal",
+      "textTransform": "capitalize",
+      "color": "rgb(131, 39, 41)"
+    },
+    {
+      "tag": "H3",
+      "text": "Find Similar Jewellery",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "Fraunces",
+      "letterSpacing": "normal",
+      "textTransform": "capitalize",
+      "color": "rgb(131, 39, 41)"
+    },
+    {
+      "tag": "H3",
+      "text": "Find In Store",
+      "fontSize": "12px",
+      "fontWeight": "500",
+      "fontFamily": "\"IBM Plex Sans\"",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "rgb(123, 120, 116)"
+    },
+    {
+      "tag": "H2",
+      "text": "We’re looking for your favourite jewellery – Our experts will reach back to you ",
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "fontFamily": "Fraunces",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "tag": "H3",
+      "text": "All Jewellery",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "Fraunces",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "tag": "H3",
+      "text": "Jewellery for Every Moment—See It All Here!",
+      "fontSize": "16px",
+      "fontWeight": "600",
+      "fontFamily": "Fraunces",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "tag": "H3",
+      "text": "Discover Timeless Crafted Gold Jewellery.",
+      "fontSize": "20px",
+      "fontWeight": "400",
+      "fontFamily": "Fraunces",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "rgb(48, 7, 8)"
+    },
+    {
+      "tag": "H3",
+      "text": "Gold",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "Fraunces",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "tag": "H3",
+      "text": "From Classic to Contemporary.",
+      "fontSize": "16px",
+      "fontWeight": "600",
+      "fontFamily": "Fraunces",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "tag": "H3",
+      "text": "Jewellery for every story your wedding holds",
+      "fontSize": "20px",
+      "fontWeight": "400",
+      "fontFamily": "Fraunces",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "rgb(48, 7, 8)"
+    },
+    {
+      "tag": "H3",
+      "text": "Diamond",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "Fraunces",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "tag": "H3",
+      "text": "Diamonds for Every Sparkle",
+      "fontSize": "16px",
+      "fontWeight": "600",
+      "fontFamily": "Fraunces",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "tag": "H3",
+      "text": "Natural Diamonds",
+      "fontSize": "20px",
+      "fontWeight": "400",
+      "fontFamily": "Fraunces",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "rgb(48, 7, 8)"
+    },
+    {
+      "tag": "H3",
+      "text": "Earrings",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "Fraunces",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "tag": "H3",
+      "text": "Earrings for You — Crafted with Precision, Designed for Elegance.",
+      "fontSize": "16px",
+      "fontWeight": "600",
+      "fontFamily": "Fraunces",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "tag": "H3",
+      "text": "Singular brilliance, infinite charm",
+      "fontSize": "20px",
+      "fontWeight": "400",
+      "fontFamily": "Fraunces",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "rgb(48, 7, 8)"
+    },
+    {
+      "tag": "H3",
+      "text": "Daily Wear",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "Fraunces",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "tag": "H3",
+      "text": "From Everyday Glow to Extraordinary Sparkle.",
+      "fontSize": "16px",
+      "fontWeight": "600",
+      "fontFamily": "Fraunces",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "tag": "H3",
+      "text": "Effortless style to make everyday sparkle.",
+      "fontSize": "20px",
+      "fontWeight": "400",
+      "fontFamily": "Fraunces",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "rgb(48, 7, 8)"
+    },
+    {
+      "tag": "H3",
+      "text": "Gemstone",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "Fraunces",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "tag": "H3",
+      "text": "Natural gemstones, vibrant colours",
+      "fontSize": "20px",
+      "fontWeight": "400",
+      "fontFamily": "Fraunces",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "rgb(48, 7, 8)"
+    },
+    {
+      "tag": "H3",
+      "text": "Wedding",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "Fraunces",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "tag": "H3",
+      "text": "Gifting",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "Fraunces",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "tag": "H3",
+      "text": "Celebrate life’s joys with Tanishq.",
+      "fontSize": "16px",
+      "fontWeight": "600",
+      "fontFamily": "Fraunces",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "tag": "H3",
+      "text": "More",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "Fraunces",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "tag": "H3",
+      "text": "",
+      "fontSize": "16px",
+      "fontWeight": "600",
+      "fontFamily": "Fraunces",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "tag": "H3",
+      "text": "",
+      "fontSize": "20px",
+      "fontWeight": "400",
+      "fontFamily": "Fraunces",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "rgb(48, 7, 8)"
+    },
+    {
+      "tag": "H3",
+      "text": "Jewellery for Every Moment—See It All Here!",
+      "fontSize": "16px",
+      "fontWeight": "600",
+      "fontFamily": "Fraunces",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "tag": "H3",
+      "text": "Discover Timeless Crafted Gold Jewellery.",
+      "fontSize": "20px",
+      "fontWeight": "400",
+      "fontFamily": "Fraunces",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "rgb(48, 7, 8)"
+    },
+    {
+      "tag": "H3",
+      "text": "Jewellery for Every Moment—See It All Here!",
+      "fontSize": "16px",
+      "fontWeight": "600",
+      "fontFamily": "Fraunces",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "tag": "H3",
+      "text": "Discover Timeless Crafted Gold Jewellery.",
+      "fontSize": "20px",
+      "fontWeight": "400",
+      "fontFamily": "Fraunces",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "rgb(48, 7, 8)"
+    },
+    {
+      "tag": "H3",
+      "text": "Jewellery for Every Moment—See It All Here!",
+      "fontSize": "16px",
+      "fontWeight": "600",
+      "fontFamily": "Fraunces",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "tag": "H3",
+      "text": "Discover Timeless Crafted Gold Jewellery.",
+      "fontSize": "20px",
+      "fontWeight": "400",
+      "fontFamily": "Fraunces",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "rgb(48, 7, 8)"
+    },
+    {
+      "tag": "H3",
+      "text": "",
+      "fontSize": "16px",
+      "fontWeight": "600",
+      "fontFamily": "Fraunces",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "tag": "H3",
+      "text": "",
+      "fontSize": "20px",
+      "fontWeight": "400",
+      "fontFamily": "Fraunces",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "rgb(48, 7, 8)"
+    },
+    {
+      "tag": "H3",
+      "text": "From Classic to Contemporary.",
+      "fontSize": "16px",
+      "fontWeight": "600",
+      "fontFamily": "Fraunces",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "tag": "H3",
+      "text": "Jewellery for every story your wedding holds",
+      "fontSize": "20px",
+      "fontWeight": "400",
+      "fontFamily": "Fraunces",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "rgb(48, 7, 8)"
+    },
+    {
+      "tag": "H3",
+      "text": "From Classic to Contemporary.",
+      "fontSize": "16px",
+      "fontWeight": "600",
+      "fontFamily": "Fraunces",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "tag": "H3",
+      "text": "Jewellery for every story your wedding holds",
+      "fontSize": "20px",
+      "fontWeight": "400",
+      "fontFamily": "Fraunces",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "rgb(48, 7, 8)"
+    },
+    {
+      "tag": "H3",
+      "text": "From Classic to Contemporary.",
+      "fontSize": "16px",
+      "fontWeight": "600",
+      "fontFamily": "Fraunces",
+      "letterSpacing": "normal",
+      "textTransform": "none",
+      "color": "rgb(0, 0, 0)"
+    }
+  ],
+  "ctas": [
+    {
+      "text": "Go To USA Website",
+      "bg": "rgb(131, 39, 41)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "20px",
+      "font": "11px/700",
+      "border": "1px solid rgb(131, 39, 41)",
+      "padding": "8px 12px"
+    },
+    {
+      "text": "Stay on this Website",
+      "bg": "rgb(255, 250, 247)",
+      "color": "rgb(131, 39, 41)",
+      "radius": "20px",
+      "font": "11px/700",
+      "border": "1px solid rgb(131, 39, 41)",
+      "padding": "8px 12px"
+    },
+    {
+      "text": "X",
+      "bg": "rgb(245, 245, 245)",
+      "color": "rgb(139, 30, 30)",
+      "radius": "50%",
+      "font": "9px/700",
+      "border": "1px solid rgba(131, 39, 41, 0.4)",
+      "padding": "0px"
+    },
+    {
+      "text": "Log in / Sign up",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(33, 37, 41)",
+      "radius": "3px",
+      "font": "16px/400",
+      "border": "1px solid rgba(0, 0, 0, 0)",
+      "padding": "11px 0px 13px"
+    },
+    {
+      "text": "Click here to search your favorite jewel",
+      "bg": "rgb(255, 255, 255)",
+      "color": "rgb(0, 0, 0)",
+      "radius": "0px",
+      "font": "16px/400",
+      "border": "0px none rgb(0, 0, 0)",
+      "padding": "0px"
+    }
+  ],
+  "header": {
+    "height": 86,
+    "bg": "rgb(255, 255, 255)",
+    "position": "fixed",
+    "items": [
+      "Search for diamond jewellery gold neckla",
+      "Log in / Sign up",
+      "Contact Us",
+      "0"
+    ]
+  },
+  "images": {
+    "count": 376,
+    "samples": [
+      {
+        "w": 36,
+        "h": 52,
+        "alt": "image",
+        "src": "backButton.png"
+      },
+      {
+        "w": 230,
+        "h": 150,
+        "alt": "image",
+        "src": "svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGL"
+      },
+      {
+        "w": 300,
+        "h": 101,
+        "alt": "image",
+        "src": "svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmL"
+      },
+      {
+        "w": 150,
+        "h": 150,
+        "alt": "",
+        "src": "svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmL"
+      },
+      {
+        "w": 150,
+        "h": 150,
+        "alt": "image",
+        "src": "svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmL"
+      },
+      {
+        "w": 22,
+        "h": 20,
+        "alt": "image",
+        "src": "diamond-icon.svg"
+      },
+      {
+        "w": 150,
+        "h": 150,
+        "alt": "",
+        "src": "svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmL"
+      },
+      {
+        "w": 150,
+        "h": 150,
+        "alt": "image",
+        "src": "svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmL"
+      },
+      {
+        "w": 150,
+        "h": 150,
+        "alt": "",
+        "src": "svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmL"
+      },
+      {
+        "w": 150,
+        "h": 150,
+        "alt": "image",
+        "src": "svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmL"
+      },
+      {
+        "w": 150,
+        "h": 150,
+        "alt": "",
+        "src": "svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmL"
+      },
+      {
+        "w": 150,
+        "h": 150,
+        "alt": "image",
+        "src": "svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmL"
+      }
+    ]
+  },
+  "breakpoints": [
+    "(max-width: 1023.98px)",
+    "(min-width: 1280px)",
+    "(min-width: 1300px)",
+    "(min-width: 1400px)",
+    "(min-width: 400px)",
+    "(min-width: 576px)",
+    "(min-width: 768px)",
+    "(min-width: 1024px)",
+    "(min-width: 1050px)",
+    "(min-width: 1200px)",
+    "(min-width: 1500px)",
+    "(min-width: 1700px)",
+    "(max-width: 399.98px)",
+    "(max-width: 575.98px)",
+    "(max-width: 767.98px)",
+    "(max-width: 1049.98px)",
+    "(max-width: 1199.98px)",
+    "(max-width: 1279.98px)",
+    "(max-width: 1299.98px)",
+    "(max-width: 1399.98px)",
+    "(max-width: 1499.98px)",
+    "(max-width: 1699.98px)",
+    "(min-width: 400px) and (max-width: 575.98px)",
+    "(min-width: 576px) and (max-width: 767.98px)",
+    "(min-width: 768px) and (max-width: 1023.98px)"
+  ]
+}

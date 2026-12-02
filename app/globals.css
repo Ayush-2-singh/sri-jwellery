@@ -1,0 +1,171 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Palette — "Temple Teal" (DESIGN-PLAN §9.1) */
+  --color-ink: #1b1a17;
+  --color-ivory: #fbf7ef;
+  --color-teal-900: #0e3b3a;
+  --color-teal-700: #1c5a56;
+  --color-teal-100: #e4ecea;
+  --color-gold: #c6a15b;
+  --color-gold-light: #e0c894;
+  --color-sindoor: #9e2b25;
+  --color-line: #e6dfd2;
+  --color-muted: #6b6459;
+
+  --font-display: var(--font-marcellus);
+  --font-sans: var(--font-dm-sans);
+
+  --radius-card: 2px;
+
+  --ease-soft: cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--color-ivory);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    line-height: 1.15;
+    letter-spacing: -0.005em;
+    text-wrap: balance;
+  }
+
+  /* Display scale — DESIGN-PLAN §9.2 */
+  h1 {
+    font-size: clamp(2.5rem, 6vw, 4rem);
+  }
+
+  h2 {
+    font-size: clamp(1.75rem, 3.6vw, 2.5rem);
+  }
+
+  h3 {
+    font-size: clamp(1.25rem, 2.2vw, 1.5rem);
+  }
+
+  a {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  ::selection {
+    background-color: var(--color-teal-900);
+    color: var(--color-ivory);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-teal-700);
+    outline-offset: 3px;
+  }
+
+  /* Numerals in prices and rates should never shift width */
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@utility eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+@utility hairline {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    color-mix(in oklab, var(--color-gold) 65%, transparent),
+    transparent
+  );
+}
+
+/* The arch — used for tiles and portrait crops. Reads as temple doorway. */
+@utility arch {
+  border-radius: 999px 999px var(--radius-card) var(--radius-card);
+}
+
+@layer components {
+  /* Section rhythm — 96px desktop / 64px mobile (DESIGN-PLAN §9.3) */
+  .section {
+    padding-block: 4rem;
+  }
+
+  .shell {
+    width: 100%;
+    max-width: 80rem;
+    margin-inline: auto;
+    padding-inline: 1.25rem;
+  }
+
+  @media (min-width: 768px) {
+    .section {
+      padding-block: 6rem;
+    }
+
+    .shell {
+      padding-inline: 2rem;
+    }
+  }
+}
+
+@layer utilities {
+  /* Motion — 300–500ms ease-out, max 12px rise (DESIGN-PLAN §9.3) */
+  .reveal {
+    opacity: 0;
+    transform: translateY(12px);
+    transition:
+      opacity 0.5s var(--ease-soft),
+      transform 0.5s var(--ease-soft);
+  }
+
+  .reveal[data-shown="true"] {
+    opacity: 1;
+    transform: none;
+  }
+
+  .zoom-frame img {
+    transition: transform 0.5s var(--ease-soft);
+  }
+
+  .zoom-frame:hover img {
+    transform: scale(1.02);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .zoom-frame img,
+  .zoom-frame:hover img {
+    transition: none;
+    transform: none;
+  }
+}
