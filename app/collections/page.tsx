@@ -4,7 +4,8 @@ import Link from "next/link";
 import { SectionHeading } from "@/components/section-heading";
 import { Reveal } from "@/components/reveal";
 import { Ornament, Divider } from "@/components/ornament";
-import { categories, products } from "@/lib/data";
+import { categories } from "@/lib/data";
+import { getProducts } from "@/lib/products";
 import { rupees } from "@/lib/gold-rate";
 import { site, defaultEnquiry } from "@/lib/site";
 
@@ -14,7 +15,9 @@ export const metadata: Metadata = {
     "Necklaces, earrings, bangles, rings, mangalsutra and chains in 22K and 18K gold — every piece priced with its metal value, making charge and GST shown separately.",
 };
 
-export default function CollectionsPage() {
+export default async function CollectionsPage() {
+  const products = await getProducts();
+
   return (
     <>
       <section className="section pb-10 md:pb-12">

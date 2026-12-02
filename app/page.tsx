@@ -6,16 +6,17 @@ import { ProductCard } from "@/components/product-card";
 import { Ornament, Divider } from "@/components/ornament";
 import {
   categories,
-  products,
   proofPoints,
   segments,
   signatureCollections,
 } from "@/lib/data";
+import { getProducts } from "@/lib/products";
 import { rateAsOfLabel, rates, rupees } from "@/lib/gold-rate";
 import { site, visitEnquiry, defaultEnquiry } from "@/lib/site";
 
-export default function HomePage() {
-  const featured = [products[0], products[1], products[4]];
+export default async function HomePage() {
+  const products = await getProducts();
+  const featured = products.slice(0, 3);
 
   return (
     <>

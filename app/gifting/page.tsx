@@ -4,7 +4,8 @@ import { SectionHeading } from "@/components/section-heading";
 import { ProductCard } from "@/components/product-card";
 import { Reveal } from "@/components/reveal";
 import { Divider } from "@/components/ornament";
-import { giftEdits, products } from "@/lib/data";
+import { giftEdits } from "@/lib/data";
+import { getProducts } from "@/lib/products";
 import { site, whatsappLink } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -24,8 +25,9 @@ const giftHelp = whatsappLink(
   `Hello ${site.name}! I'm looking for a gift. Budget is ______ and it's for my ______. What would you suggest?`,
 );
 
-export default function GiftingPage() {
-  const picks = [products[4], products[3], products[5]];
+export default async function GiftingPage() {
+  const products = await getProducts();
+  const picks = products.slice(0, 3);
 
   return (
     <>

@@ -5,19 +5,22 @@ import { notFound } from "next/navigation";
 import { PriceBreakup } from "@/components/price-breakup";
 import { ProductCard } from "@/components/product-card";
 import { Reveal } from "@/components/reveal";
-import { getProduct, products, getCategory } from "@/lib/data";
+import { getCategory } from "@/lib/data";
+import { getProduct, getProducts } from "@/lib/products";
 import { makingLabel, priceBreakup, rupees, rateAsOfLabel } from "@/lib/gold-rate";
 import { site, visitEnquiry, whatsappLink } from "@/lib/site";
 
 type Params = { params: Promise<{ slug: string }> };
 
-export function generateStaticParams() {
-  return products.map((p) => ({ slug: p.slug }));
-}
+// A piece added in the admin panel has no build-time slug, so this route blocks
+// on its data rather than pretending to prerender.
+export const instant = false;
 
+// Product pages render on demand: a piece added in the admin panel must be
+// reachable without a deploy.
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { slug } = await params;
-  const product = getProduct(slug);
+  const product = await getProduct(slug);
   if (!product) return { title: "Not found" };
 
   return {
@@ -29,7 +32,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
 
 export default async function ProductPage({ params }: Params) {
   const { slug } = await params;
-  const product = getProduct(slug);
+  const product = await getProduct(slug);
   if (!product) notFound();
 
   const category = getCategory(product.category);
@@ -40,7 +43,8 @@ export default async function ProductPage({ params }: Params) {
     making: product.making,
   });
 
-  const similar = products.filter((p) => p.slug !== product.slug).slice(0, 3);
+  const all = await getProducts();
+  const similar = all.filter((p) => p.slug !== product.slug).slice(0, 3);
 
   const enquiry = whatsappLink(
     `Hello ${site.name}! I'm interested in the ${product.name} (${product.metal}, ${product.weightLabel}) listed at ${rupees(product.price)}. Can you tell me more?`,

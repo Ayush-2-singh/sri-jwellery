@@ -3,7 +3,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ProductCard } from "@/components/product-card";
 import { Reveal } from "@/components/reveal";
-import { categories, getCategory, productsIn } from "@/lib/data";
+import { categories, getCategory } from "@/lib/data";
+import { productsIn } from "@/lib/products";
 import { defaultEnquiry, site } from "@/lib/site";
 
 type Params = { params: Promise<{ category: string }> };
@@ -28,7 +29,7 @@ export default async function CategoryPage({ params }: Params) {
   const found = getCategory(category);
   if (!found) notFound();
 
-  const items = productsIn(found.slug);
+  const items = await productsIn(found.slug);
   const others = categories.filter((c) => c.slug !== found.slug).slice(0, 4);
 
   return (
